@@ -1,5 +1,6 @@
 # Enterprise-Kerberos-Authentication-Secure-Identity-Management-Implementation
 
+A practical implementation of Kerberos-based authentication in Windows Server 2019 Active Directory Domain Services (AD DS), demonstrating ticket-based authentication, Key Distribution Center (KDC) functionality, Service Principal Name (SPN) management, authentication validation, and secure access to domain resources.
 
 
 <p align="center">
