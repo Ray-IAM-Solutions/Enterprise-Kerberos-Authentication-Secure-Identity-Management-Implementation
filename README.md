@@ -2,14 +2,24 @@
 
 A practical implementation of Kerberos-based authentication in Windows Server 2019 Active Directory Domain Services (AD DS), demonstrating ticket-based authentication, Key Distribution Center (KDC) functionality, Service Principal Name (SPN) management, authentication validation, and secure access to domain resources.
 
+
+
+# Security Objective:
+Implement Kerberos-based authentication in Windows Server 2019 AD DS to ensure secure identity verification, ticket-based authentication, and controlled access to domain resources.
+
+# Business Impact: 
+Strengthens enterprise identity security, reduces credential exposure, and improves secure access to organisational IT resources.
+
+# Security Risks Addressed:
+Mitigates risks associated with credential interception, unauthorised access, service impersonation, ticket replay attacks, and SPN misconfiguration.
+
+
 # Program Walk-Through:
 
 <p align="center">
 Kerberos configuration: <br/>
- 
-Security objective: Demonstrates that the Domain Controller provides Kerberos authentication services.
 
-<br />
+ <br />
 <br />
 
 KDC service running. 
